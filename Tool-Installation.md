@@ -14,3 +14,39 @@ https://dev.mysql.com/doc/refman/5.7/en/installing.html
 * Download the last released version of the MeasurePlatform : 
 https://github.com/ITEA3-Measure/QualityGuardAnalysis/releases/edit/untagged-b95473b46c56c40610ad
 * Unzip the project in your tool directory.
+# Configure the platform
+Platform is parametrize using a property file. This property file has to be put in the same folder of the measure-platform-0.0.1-SNAPSHOT.jar binary application.
+
+Edit the application.properties file :
+
+## General Properties
+
+Property| Description | Default Value
+------------------------- | -------------|-------------
+**spring.datasource.url** | JDBC  URL of the database ex: "jdbc:mysql://"+ ip of computer in which is installed MySQL +"/" +  database name.|jdbc:mysql://localhost:3306/qualityguardanalysis
+**spring.datasource.username**| Loign MySQL.|root
+**spring.datasource.password**|Password MySQL.|root
+**spring.datasource.driver-class-name**|Driver JDBC for MySQL|com.mysql.jdbc.Driver
+**server.port**|Port of the QualityGuardAnalysisTool web application |8585
+
+
+## Mail Server configuration
+In order to register new users, you have to configure a mail server.
+
+Property| Description | Default Value
+-------| --------|-----
+spring.mail.host|Url of the mail service|smtp.gmail.com
+spring.mail.port|Port of the mail service|587
+spring.mail.username|Login of the mail account|
+spring.mail.password|Password of the mail account|
+spring.mail.protocol|mail protocole|smtp
+spring.mail.tls|-|true
+spring.mail.properties.mail.smtp.auth|-|true
+spring.mail.properties.mail.smtp.starttls.enable|-|true
+spring.mail.properties.mail.smtp.ssl.trust=|-|smtp.gmail.com
+
+# Start the Quality Guard Analysis Tool
+1. **Start MySQL**
+2. **Start the Quality Guard Analysis Tool :
+
+To access to the platform : http://localhost:8585/#/
