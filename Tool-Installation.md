@@ -6,3 +6,10 @@ https://dev.mysql.com/downloads/mysql/
 * Install MySQL using these instructions : 
 https://dev.mysql.com/doc/refman/5.7/en/installing.html
 * Create a new database named "qualityguardanalysis".
+## Java 1.8 Installation
+* Download and install the jdk8 in your environment :http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+
+# Download the Platform
+
+* Download the last released version of the MeasurePlatform : https://github.com/ITEA3-Measure/MeasurePlatform/releases
+* Unzip the platform in your tool directory.
