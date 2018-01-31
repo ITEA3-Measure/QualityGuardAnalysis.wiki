@@ -11,5 +11,6 @@ https://dev.mysql.com/doc/refman/5.7/en/installing.html
 
 # Download the Platform
 
-* Download the last released version of the MeasurePlatform : https://github.com/ITEA3-Measure/MeasurePlatform/releases
-* Unzip the platform in your tool directory.
+* Download the last released version of the MeasurePlatform : 
+https://github.com/ITEA3-Measure/QualityGuardAnalysis/releases/edit/untagged-b95473b46c56c40610ad
+* Unzip the project in your tool directory.
