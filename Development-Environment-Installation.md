@@ -52,10 +52,10 @@ spring.mail.properties.mail.smtp.ssl.trust=|-|smtp.gmail.com
 1. **Start the Measure platform:**
 * **From Eclipse As Release**: Select the "QualityGuardAnalysisApp.java" file and Right Click > Run as > Java Application
 
-<img src="https://preview.ibb.co/dXuYG6/first_pic.png" width="400" height="400" />
+<a href="https://ibb.co/dtLjOm"><img src="https://preview.ibb.co/dXuYG6/first_pic.png" alt="first_pic" border="0"></a>
 
 * **From Eclipse As Debug**: Select the "QualityGuardAnalysisApp.java" file and Right Click > Debug as > Java Application
 
-<img src="https://preview.ibb.co/grz3im/second_pic.png" width="400" height="400" />
+<a href="https://ibb.co/eBfXb6"><img src="https://preview.ibb.co/grz3im/second_pic.png" alt="second_pic" border="0"></a>
 
 To access to the platform: http://localhost:8585/#/
