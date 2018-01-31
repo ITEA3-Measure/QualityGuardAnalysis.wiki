@@ -7,7 +7,7 @@ https://dev.mysql.com/downloads/mysql/
 https://dev.mysql.com/doc/refman/5.7/en/installing.html
 * Create a new database named "qualityguardanalysis".
 ## Java 1.8 Installation
-* Download and install the jdk8 in your environment :http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+* Download and install the jdk8 in your environment : http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 # Download the Platform
 
