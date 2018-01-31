@@ -1,5 +1,5 @@
 ### Connection Using the default User Account
-At deployment, the Measure Platform is created with 2 default accounts:
+At deployment, the Quality Guard Analysis Tool is created with 2 default accounts:
 
 1. **Administrator account**
 
@@ -12,4 +12,4 @@ At deployment, the Measure Platform is created with 2 default accounts:
 * Login : user
 * Password : user
 
-You should change the password of this account as soon as possible after platform deployment. For more information related to the User Account management, please refer to the related section in MeasurePlatform documentation.
+You should change the password of this account as soon as possible after platform deployment. For more information related to the User Account management, please refer to the related section in QualityGuardAnalysisTool documentation.
