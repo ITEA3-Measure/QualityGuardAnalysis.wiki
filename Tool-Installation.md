@@ -9,13 +9,13 @@ https://dev.mysql.com/doc/refman/5.7/en/installing.html
 ## Java 1.8 Installation
 * Download and install the jdk8 in your environment : http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
-# Download the Platform
+# Download the Quality Guard Analysis Tool
 
-* Download the last released version of the MeasurePlatform : 
+* Download the last released version of the QualityGuardAnalysisTool : 
 https://github.com/ITEA3-Measure/QualityGuardAnalysis/releases/edit/untagged-b95473b46c56c40610ad
 * Unzip the project in your tool directory.
-# Configure the platform
-Platform is parametrize using a property file. This property file has to be put in the same folder of the measure-platform-0.0.1-SNAPSHOT.jar binary application.
+# Configure the Quality Guard Analysis Tool
+Platform is parametrize using a property file. This property file has to be put in the same folder of the quality-guard-analysis-0.0.1-SNAPSHOT.jar binary application.
 
 Edit the application.properties file :
 
@@ -47,6 +47,6 @@ spring.mail.properties.mail.smtp.ssl.trust=|-|smtp.gmail.com
 
 # Start the Quality Guard Analysis Tool
 1. **Start MySQL**
-2. **Start the Quality Guard Analysis Tool :
+2. **Start the Quality Guard Analysis Tool :** java -jar quality-guard-analysis-0.0.1-SNAPSHOT.jar
 
 To access to the platform : http://localhost:8585/#/
