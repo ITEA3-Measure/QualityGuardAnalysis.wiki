@@ -5,4 +5,4 @@ The Quality Guard Analysis Tool can be executed in both Linux or Windows systems
 https://dev.mysql.com/downloads/mysql/
 * Install MySQL using these instructions : 
 https://dev.mysql.com/doc/refman/5.7/en/installing.html
-* Create a new database named "measureplatform".
+* Create a new database named "qualityguardanalysis".
