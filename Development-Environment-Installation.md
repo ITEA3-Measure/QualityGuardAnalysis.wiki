@@ -11,8 +11,8 @@ https://dev.mysql.com/doc/refman/5.7/en/installing.html
 
 # Download the Quality Guard Analysis Tool
 
-* Download the last released version of the QualityGuardAnalysisTool : 
-https://github.com/ITEA3-Measure/QualityGuardAnalysis/releases/edit/untagged-b95473b46c56c40610ad
+* Download the last released version of the QualityGuardAnalysisTool :
+https://github.com/ITEA3-Measure/QualityGuardAnalysis/releases
 * Unzip the project in your tool directory.
 # Configure the Quality Guard Analysis Tool
 Platform is parametrize using a property file. This property file has to be put in the same folder of the quality-guard-analysis-0.0.1-SNAPSHOT.jar binary application.
