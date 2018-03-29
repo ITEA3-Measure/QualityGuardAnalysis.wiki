@@ -34,6 +34,7 @@ Property| Description | Default Value
 1. **Start Elasticsearch :** ./elasticsearch-5.4.0/bin/elasticsearch
 1. **Start Kibana:**./kibana-5.4.0/bin/kibana
 1. **Start the Measure platform:**
+1. **Start th Quality Guard Analysis**
 * **From Eclipse As Release**: Select the "QualityGuardAnalysisApp.java" file and Right Click > Run as > Java Application
 
 <a href="https://ibb.co/dtLjOm"><img src="https://preview.ibb.co/dXuYG6/first_pic.png" alt="first_pic" border="0"></a>
