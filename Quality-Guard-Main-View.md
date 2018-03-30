@@ -1,6 +1,6 @@
 The main view provided by the Quality Guard Analysis tool allow to visualise the state of each constraints defined by the tool. For each constraints, a history of the last incidents can be visualising.
 
-### Show defined constraints
+## Show defined constraints
 In order to visualise the Quality Guard main view, the quality guard defined in the tool should be scheduled in the Quality Guard configuration page.
 
 1. In the Project view of the measure platform, click on the Quality Guard tab.
