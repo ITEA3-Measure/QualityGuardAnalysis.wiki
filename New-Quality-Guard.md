@@ -1,7 +1,7 @@
 
 <img src="https://preview.ibb.co/b97ALS/image_23.png" alt="image_23" width="600">
 
-<img src="https://preview.ibb.co/gN970S/image_26.png" alt="image_26" width="600">
+<img src="https://preview.ibb.co/gN970S/image_26.png" alt="image_26" width="600"/>
 
 [1] : Quality Guard Name field
 
