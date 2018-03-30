@@ -1,11 +1,11 @@
-## Quality Guard Analysis Tool
+# Quality Guard Analysis Tool
 
 The quality guard analysis tools is an application which allow to provide advance data analysis functionalities apply to data collected by the measure platform. This analysis services are external application integrated to the platform as components.
  
 The integration is based on 2 principle: the platform provide the REST API which allow the analysis tool to access to the platform data and the analysis tools provide specific web pages which are directly embedded to the Measure Platform web application.
 
-## Tool Installation
-### Prerequired
+# Tool Installation
+## Prerequired
 The Quality Guard Analysis Tool can be executed in both Linux or Windows systems. To be executed, the tool requires the installation of a MySQL database, and Java 1.8.
 * MySQL Installation
   * Download MySQL Community Server ver. 5.7 or above : 
@@ -16,17 +16,17 @@ https://dev.mysql.com/doc/refman/5.7/en/installing.html
 * Java 1.8 Installation
   * Download and install the jdk8 in your environment : http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
-# Download the Quality Guard Analysis Tool
+## Download the Quality Guard Analysis Tool
 
 * Download the last released version of the QualityGuardAnalysisTool : 
 https://github.com/ITEA3-Measure/QualityGuardAnalysis/releases
 * Unzip the project in your tool directory.
-# Configure the Quality Guard Analysis Tool
+## Configure the Quality Guard Analysis Tool
 Platform is parametrize using a property file. This property file has to be put in the same folder of the quality-guard-analysis-0.0.1-SNAPSHOT.jar binary application.
 
 Edit the application.properties file :
 
-## General Properties
+### General Properties
 
 Property| Description | Default Value
 ------------------------- | -------------|-------------
@@ -36,7 +36,7 @@ Property| Description | Default Value
 **spring.datasource.driver-class-name**|Driver JDBC for MySQL|com.mysql.jdbc.Driver
 **server.port**|Port of the QualityGuardAnalysisTool web application |8585
 
-# Start the Quality Guard Analysis Tool
+## Start the Quality Guard Analysis Tool
 1. **Start MySQL**
 2. **Start the Quality Guard Analysis Tool :** java -jar quality-guard-analysis-0.0.1-SNAPSHOT.jar
 
