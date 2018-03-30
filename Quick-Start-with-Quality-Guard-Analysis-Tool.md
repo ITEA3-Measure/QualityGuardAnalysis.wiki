@@ -5,4 +5,3 @@ The quality guard analysis tools is an application which allow to provide advanc
 The integration is based on 2 principle: the platform provide the REST API which allow the analysis tool to access to the platform data and the analysis tools provide specific web pages which are directly embedded to the Measure Platform web application.
 
 1. [Tool Installation](https://github.com/ITEA3-Measure/QualityGuardAnalysis/wiki/Tool-Installation)
-2. [First steps with the Tool](https://github.com/ITEA3-Measure/QualityGuardAnalysis/wiki/First-Steps-with-the-Tool)
