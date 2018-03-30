@@ -17,7 +17,7 @@ In order to visualise the Quality Guard main view, the quality guard defined in 
 
 4.
 
-<a href="https://ibb.co/ePehh7"><img src="https://preview.ibb.co/mxAoN7/image_11.png" alt="image_11" border="0"></a>
+<a href="https://ibb.co/cZ7w9n"><img src="https://preview.ibb.co/e7hUUn/image_11.png" alt="image_11" border="0"></a>
 
 5.
 
