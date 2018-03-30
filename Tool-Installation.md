@@ -29,22 +29,6 @@ Property| Description | Default Value
 **spring.datasource.driver-class-name**|Driver JDBC for MySQL|com.mysql.jdbc.Driver
 **server.port**|Port of the QualityGuardAnalysisTool web application |8585
 
-
-## Mail Server configuration
-In order to register new users, you have to configure a mail server.
-
-Property| Description | Default Value
--------| --------|-----
-spring.mail.host|Url of the mail service|smtp.gmail.com
-spring.mail.port|Port of the mail service|587
-spring.mail.username|Login of the mail account|
-spring.mail.password|Password of the mail account|
-spring.mail.protocol|mail protocole|smtp
-spring.mail.tls|-|true
-spring.mail.properties.mail.smtp.auth|-|true
-spring.mail.properties.mail.smtp.starttls.enable|-|true
-spring.mail.properties.mail.smtp.ssl.trust=|-|smtp.gmail.com
-
 # Start the Quality Guard Analysis Tool
 1. **Start MySQL**
 2. **Start the Quality Guard Analysis Tool :** java -jar quality-guard-analysis-0.0.1-SNAPSHOT.jar
