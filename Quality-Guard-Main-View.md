@@ -7,7 +7,7 @@ In order to visualise the Quality Guard main view, the quality guard defined in 
 
 <a href="https://ibb.co/eYrypn"><img src="https://preview.ibb.co/fBRnh7/image_15.png" alt="image_15" border="0"></a>
 
-2. A list of quality guards with their constraints states is displayed
+2. A list of quality guards is displayed
 
 <a href="https://ibb.co/k0hXFS"><img src="https://preview.ibb.co/nvSzvS/image_9.png" alt="image_9" border="0"></a>
 
