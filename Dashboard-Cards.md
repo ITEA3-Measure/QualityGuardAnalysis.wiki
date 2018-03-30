@@ -1,1 +1,1 @@
-Dashboard Cards
+The dashboard cards provided by the Quality Guard Analysis tool allow to get an overview of the state of either the quality guards or the constraints vioaltions in each project. 
