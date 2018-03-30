@@ -20,5 +20,5 @@ In order to add a new dashboard card:
 2. Click on the Analysis card placeholder and configure your specific card.
 <img src="https://preview.ibb.co/iuoiN7/image_18.png" alt="image_18" border="0" width="600">
 
-3. The Quality overview and issues dashboard cards
+3. The Quality overview and issues dashboard cards in the project page configuration
 <img src="https://preview.ibb.co/k7mXjn/image_14.png" alt="image_14" width="600">
