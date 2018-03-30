@@ -1,1 +1,0 @@
-Show the registered Quality Guard list
