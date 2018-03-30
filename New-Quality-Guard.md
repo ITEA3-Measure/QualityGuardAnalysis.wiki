@@ -1,5 +1,3 @@
-
-
 ## Prerequired
 The Quality Gate tool should be registered into the Measure platform in order to manage and configure the quality guard rules.
 * Add new analysis tool instance from the configuration tab of the project page configuration
@@ -13,5 +11,3 @@ The Quality Gate tool should be registered into the Measure platform in order to
 
 * A new Quality Guard tab will be created
 <img src="https://preview.ibb.co/eXbUfS/image_23.png" alt="image_23" width="600">
-
-
