@@ -2,8 +2,7 @@
 
 ### User Documentation
 * [Quality Guard Configuration](https://github.com/ITEA3-Measure/QualityGuardAnalysis/wiki/Quality-Guard-Configuration)
-  * [Add new Quality Guard](https://github.com/ITEA3-Measure/QualityGuardAnalysis/wiki/New-Quality-Guard)
-  * [Show the registered Quality Guard list](https://github.com/ITEA3-Measure/QualityGuardAnalysis/wiki/Registered-Quality-Guard-list)
+ Guard-list)
 * [Quality Guard Main View](https://github.com/ITEA3-Measure/QualityGuardAnalysis/wiki/Quality-Guard-Main-View)
 * [Dashboard Cards](https://github.com/ITEA3-Measure/QualityGuardAnalysis/wiki/Dashboard-Cards)
 
