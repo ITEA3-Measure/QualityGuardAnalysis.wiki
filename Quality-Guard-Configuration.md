@@ -22,7 +22,7 @@ To create a new Quality Guard applied of a specific project:
 2. Fill the Quality Guard pop-up form  
 <img src="https://preview.ibb.co/gN970S/image_26.png" alt="image_26" width="600"/>
 
-[1] : Quality Guard Name field
+[1] : Quality Guard name field
 
 [2] : Description field
 
