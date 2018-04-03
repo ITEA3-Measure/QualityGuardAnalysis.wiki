@@ -34,7 +34,7 @@ To create a new Quality Guard applied of a specific project:
 
 [6] : Error value field
 
-[7] : Interval agregation field: Strict, by minute, by hour, by day, by week, by month
+[7] : Interval aggregation field: Strict, by minute, by hour, by day, by week, by month
 
 3. The registered Quality Guard list is visualised 
 <img src="https://preview.ibb.co/kZ9UEn/image_25.png" alt="image_25" width="600">
