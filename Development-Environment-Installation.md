@@ -23,6 +23,9 @@ Edit the application.properties file :
 
 Property| Description | Default Value
 ------------------------- | -------------|-------------
+**measure-platform.url** | URL of the measure platform | http://localhost/
+**analysis-tool.ws.url** | URL of the quality guard analysis tool | http://localhost:8585/
+**analysis-tool.url** | URL of the quality guard analysis tool | http://localhost:8585/#/
 **spring.datasource.url** | JDBC  URL of the database ex: "jdbc:mysql://"+ ip of computer in which is installed MySQL database name.|jdbc:mysql://localhost:3306/qualityguardanalysis
 **spring.datasource.username**| Loign MySQL.|root
 **spring.datasource.password**|Password MySQL.|root
@@ -36,8 +39,8 @@ In this case, you have to follow these steps:
 1. **Start MySQL**
 1. **Start Elasticsearch :** ./elasticsearch-5.4.0/bin/elasticsearch
 1. **Start Kibana:**./kibana-5.4.0/bin/kibana
-1. **Start the Measure platform**
-1. **Start the Quality Guard Analysis:**
+1. **Start the Measure platform:**  java -jar measure-platform-0.0.1-SNAPSHOT.jar 
+1. **Start the Quality Guard Analysis:** java -jar quality-guard-analysis-0.0.1-SNAPSHOT.jar
 * **From Eclipse As Release**: Select the "QualityGuardAnalysisApp.java" file and Right Click > Run as > Java Application
 
 <a href="https://ibb.co/dtLjOm"><img src="https://preview.ibb.co/dXuYG6/first_pic.png" alt="first_pic" border="0"></a>
