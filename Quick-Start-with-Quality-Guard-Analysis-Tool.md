@@ -41,6 +41,9 @@ Property| Description | Default Value
 
 ## Start the Quality Guard Analysis Tool
 1. **Start MySQL**
-2. **Start the Quality Guard Analysis Tool :** java -jar quality-guard-analysis-0.0.1-SNAPSHOT.jar
+2. **Start Elasticsearch** : ./elasticsearch-5.4.0/bin/elasticsearch
+3. **Start Kibana:** ./kibana-5.4.0/bin/kibana
+4. **Start the Measure platform** : java -jar measure-platform-0.0.1-SNAPSHOT.jar
+4. **Start the Quality Guard Analysis Tool :** java -jar quality-guard-analysis-0.0.1-SNAPSHOT.jar
 
 To access to the platform : http://localhost:8585/#/
