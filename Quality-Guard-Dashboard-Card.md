@@ -1,1 +1,0 @@
-Quality Guard Dashboard Card
