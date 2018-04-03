@@ -30,9 +30,9 @@ Edit the application.properties file :
 
 Property| Description | Default Value
 ------------------------- | -------------|-------------
-**measure-platform.url** |
-**analysis-tool.ws.url** |
-**analysis-tool.url** |
+**measure-platform.url** | URL of the measure platform | http://localhost/
+**analysis-tool.ws.url** | URL of the quality guard analysis tool | http://localhost:8585/
+**analysis-tool.url** | URL of the quality guard analysis tool | http://localhost:8585/#/
 **spring.datasource.url** | JDBC  URL of the database ex: "jdbc:mysql://"+ ip of computer in which is installed MySQL database name.|jdbc:mysql://localhost:3306/qualityguardanalysis
 **spring.datasource.username**| Loign MySQL.|root
 **spring.datasource.password**|Password MySQL.|root
