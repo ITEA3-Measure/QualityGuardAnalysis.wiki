@@ -44,10 +44,7 @@ Property| Description | Default Value
 
 ## Start the Quality Guard Analysis Tool
 1. **Start MySQL**
-2. **Start Elasticsearch** : ./elasticsearch-5.4.0/bin/elasticsearch
-3. **Start Kibana:** ./kibana-5.4.0/bin/kibana
-4. **Start the Measure platform** : java -jar measure-platform-{version}.jar
 2. **Follow [these steps](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Platform-Installation#start-the-platform) to launch the measure platform
-4. **Start the Quality Guard Analysis Tool :** java -jar quality-guard-analysis-{version}.war
+3. **Start the Quality Guard Analysis Tool :** java -jar quality-guard-analysis-{version}.war
 
 The analysis tool is embedded and accessible via the measure platform : http://localhost/#/
