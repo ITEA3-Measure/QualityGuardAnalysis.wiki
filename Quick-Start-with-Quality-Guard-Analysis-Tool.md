@@ -50,7 +50,7 @@ Property| Description | Default Value
 1. **Start MySQL**
 2. **Start Elasticsearch** : ./elasticsearch-5.4.0/bin/elasticsearch
 3. **Start Kibana:** ./kibana-5.4.0/bin/kibana
-4. **Start the Measure platform** : java -jar measure-platform-0.0.1-SNAPSHOT.jar
-4. **Start the Quality Guard Analysis Tool :** java -jar quality-guard-analysis-0.0.1-SNAPSHOT.jar
+4. **Start the Measure platform** : java -jar measure-platform-{version}.jar
+4. **Start the Quality Guard Analysis Tool :** java -jar quality-guard-analysis-{version}.war
 
-To access to the platform : http://localhost:8585/#/
+The analysis tool is embedded and accessible via the measure platform : http://localhost/#/
