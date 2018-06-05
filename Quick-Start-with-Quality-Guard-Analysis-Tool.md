@@ -7,7 +7,7 @@ The integration is based on 2 principle: the platform provide the REST API which
 # Tool Installation
 ## Prerequired
 The Quality Guard Analysis Tool can be executed in both Linux or Windows systems. To be executed, the tool requires the installation of the following tools:
-#### Backend Toolkits
+#### Back-end Toolkit
 * MySQL Installation
   * Download MySQL Community Server ver. 5.7 or above : 
 https://dev.mysql.com/downloads/mysql/
@@ -17,8 +17,11 @@ https://dev.mysql.com/doc/refman/5.7/en/installing.html
 * Java 1.8 Installation
   * Download and install the jdk8 in your environment : http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
-#### Frontend Tollkits
-
+#### Front-end Toolkit
+* Node.js
+  * Download Node.js ver. 8.11.2 (includes npm 5.6.0) : https://nodejs.org/en/download/
+* Yarn
+  * Download Yarn Package Manager ver. 1.7.0 or above : https://yarnpkg.com
 
 ## Download the Quality Guard Analysis Tool
 
@@ -26,7 +29,7 @@ https://dev.mysql.com/doc/refman/5.7/en/installing.html
 https://github.com/ITEA3-Measure/QualityGuardAnalysis/releases
 * Unzip the project in your tool directory.
 ## Configure the Quality Guard Analysis Tool
-Tool is parametrize using a property file. This property file has to be put in the same folder of the quality-guard-analysis-0.0.1-SNAPSHOT.jar binary application.
+Tool is parametrize using a property file. This property file has to be put in the same folder of the quality-guard-analysis-{version}.war binary application.
 
 Edit the application.properties file :
 
