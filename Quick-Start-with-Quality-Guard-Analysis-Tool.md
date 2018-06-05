@@ -44,7 +44,7 @@ Property| Description | Default Value
 
 ## Start the Quality Guard Analysis Tool
 1. **Start MySQL**
-2. **Follow [these steps](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Platform-Installation#start-the-platform) to launch the measure platform
+2. **Follow [these steps](https://github.com/ITEA3-Measure/MeasurePlatform/wiki/Platform-Installation#start-the-platform) to launch the measure platform**
 3. **Start the Quality Guard Analysis Tool :** java -jar quality-guard-analysis-{version}.war
 
 The analysis tool is embedded and accessible via the measure platform : http://localhost/#/
