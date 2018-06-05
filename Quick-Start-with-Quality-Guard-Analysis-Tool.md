@@ -18,10 +18,10 @@ https://dev.mysql.com/doc/refman/5.7/en/installing.html
   * Download and install the jdk8 in your environment : http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 #### Front-end Toolkit
-* Node.js
+* Node.js Installation
   * Download Node.js ver. 8.11.2 (includes npm 5.6.0) : https://nodejs.org/en/download/
-* Yarn
-  * Download Yarn Package Manager ver. 1.7.0 or above : https://yarnpkg.com
+* Yarn Package Manager Installation
+  * Download Yarn ver. 1.7.0 or above : https://yarnpkg.com
 
 ## Download the Quality Guard Analysis Tool
 
