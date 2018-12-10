@@ -22,7 +22,7 @@ https://dev.mysql.com/doc/refman/5.7/en/installing.html
 https://github.com/ITEA3-Measure/QualityGuardAnalysis/releases
 * Unzip the project in your tool directory.
 ## Configure the Quality Guard Analysis Tool
-Tool is parametrize using a property file. This property file has to be put in the same folder of the quality-guard-analysis-{version}.war binary application.
+The tool is parametrize using a property file. This property file has to be put in the same folder of the quality-guard-analysis-{version}.war binary application.
 
 Edit the application.properties file :
 
