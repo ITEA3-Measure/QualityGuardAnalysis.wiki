@@ -33,9 +33,9 @@ Property| Description | Default Value
 **measure-platform.url** | URL of the measure platform | localhost/
 **analysis-tool.url** | URL of the quality guard analysis tool | localhost:8585/#/
 **analysis-tool.elasticsearch.url** | Url of Elasticsearch search engine | 127.0.0.1
-**analysis-tool.elasticsearch.port** | Port of Elasticsearch search engine | 9300
+**analysis-tool.elasticsearch.port** | Port of Elasticsearch nodes communication | 9300
 **analysis-tool.elasticsearch.cluster-key** | CLuster key of Elasticsearch search engine | cluster.name
-**analysis-tool.elasticsearch.cluster-name | CLuster name of Elasticsearch search engine | elasticsearch
+**analysis-tool.elasticsearch.cluster-name** | CLuster name of Elasticsearch search engine | elasticsearch
 **spring.datasource.url** | JDBC  URL of the database ex: "jdbc:mysql://"+ ip of computer in which is installed MySQL database name.|jdbc:mysql://localhost:3306/qualityguardanalysis
 **spring.datasource.username**| Loign MySQL.|root
 **spring.datasource.password**|Password MySQL.|root
